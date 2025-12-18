@@ -68,6 +68,9 @@
 				
 				if(_login != "") {
 					if(_password != "") {
+						// Добавить проверку на корректность пароля
+
+
 						if(_password == _passwordCopy) {
 							loading.style.display = "block";
 							button.className = "button_diactive";
@@ -112,6 +115,11 @@
 				} else alert("Введите логин.");
 			}
 			
+			function CheckPassword(value) {
+				let regex = //;
+				Regex regex = new Regex(@"([a-zA-Z0-9 ._- ]{4,}@[a-zA-Z0-9 ._- ]{2, }\.[a-zA-Z0-9 _- ]{2, })");
+			}
+
 			function PressToEnter(e) {
 				if (e.keyCode == 13) {
 					var _login = document.getElementsByName("_login")[0].value;
