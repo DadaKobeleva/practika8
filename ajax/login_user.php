@@ -1,4 +1,5 @@
 <?php
+
 	session_start();
 	include("../settings/connect_datebase.php");
 	
@@ -18,7 +19,7 @@
 	
 	if($id != -1) {
 		$_SESSION['mail'] = $login;
-		$_SESSION['preuser'] = $id;
+		// $_SESSION['user'] = $id;
 	}
 	echo md5(md5($id));
 ?>
